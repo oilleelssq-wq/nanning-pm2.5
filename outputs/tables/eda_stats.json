@@ -1,0 +1,104 @@
+{
+  "Q1": {
+    "n": 2376,
+    "mean": 18.71,
+    "median": 15.2,
+    "std": 12.6,
+    "p95": 45.1,
+    "max": 73.6,
+    "min": 0.8,
+    "skew": 1.46,
+    "grade": {
+      "优": 2121,
+      "良": 255,
+      "轻度污染": 0,
+      "中度污染": 0,
+      "重度及以上": 0
+    },
+    "grade_pct": {
+      "优": 89.3,
+      "良": 10.7,
+      "轻度污染": 0.0,
+      "中度污染": 0.0,
+      "重度及以上": 0.0
+    },
+    "over35": 256,
+    "over35_pct": 10.8
+  },
+  "Q2": {
+    "peak_hour": 23,
+    "peak_mean": 24.12,
+    "low_hour": 15,
+    "low_mean": 12.79,
+    "ratio": 1.89,
+    "night_mean": 22.97,
+    "noon_mean": 12.93,
+    "dow_mean": {
+      "0": 19.5,
+      "1": 18.02,
+      "2": 19.3,
+      "3": 20.11,
+      "4": 19.74,
+      "5": 17.19,
+      "6": 17.03
+    },
+    "dow_range": 3.09
+  },
+  "Q3": {
+    "corr_wind": -0.478,
+    "corr_humidity": 0.338,
+    "corr_temp": -0.126,
+    "corr_pressure": 0.072,
+    "corr_precip": -0.052,
+    "ws_low_mean": 31.57,
+    "ws_high_mean": 11.31,
+    "rh_low_mean": 11.47,
+    "rh_high_mean": 24.53,
+    "calm_hours": 96,
+    "rain_hours": 461,
+    "rain_mean": 15.34,
+    "norain_mean": 19.52
+  },
+  "Q4": {
+    "acf1": 0.9703,
+    "acf3": 0.8467,
+    "acf24": 0.5224,
+    "acf48": 0.3763,
+    "month_mean": {
+      "8": 13.56,
+      "9": 20.3,
+      "10": 18.61,
+      "11": 17.3,
+      "12": 19.09
+    },
+    "episodes": 31,
+    "episode_mean_len": 8.26,
+    "episode_max_len": 17,
+    "episode_hours": 256
+  },
+  "Q5": {
+    "corr_pm10": 0.994,
+    "corr_no2": 0.779,
+    "corr_co": 0.6,
+    "corr_o3": -0.305,
+    "ratio_pm25_pm10": 0.959,
+    "o3_peak_hour": 15,
+    "o3_peak": 123.3,
+    "no2_peak_hour": 23,
+    "no2_peak": 22.6,
+    "aqi_gap_median": 10.0,
+    "aqi_gap_gt10": 1133
+  },
+  "Q6": {
+    "hour_start": "2026-08-31 00:00:00",
+    "hour_end": "2026-12-07 23:00:00",
+    "n_hours": 2376,
+    "missing_hours": 0,
+    "obs_time": "2026-12-07 14:00:00",
+    "cams_pm25": 11.2,
+    "obs_pm25": 20.3,
+    "gap_pct": 44.8,
+    "cams_temp": 30.0,
+    "obs_temp": 29.1
+  }
+}

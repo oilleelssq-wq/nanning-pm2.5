@@ -1,0 +1,42 @@
+﻿字段,类型,单位,说明,来源
+time,datetime,—,整点时间戳（Asia/Shanghai）,整合键
+pm2_5,float,μg/m³,当前小时 PM2.5 浓度,S1 空气质量
+pm10,float,μg/m³,当前小时 PM10 浓度,S1 空气质量
+co,float,μg/m³,当前小时一氧化碳浓度,S1 空气质量
+no2,float,μg/m³,当前小时二氧化氮浓度,S1 空气质量
+so2,float,μg/m³,当前小时二氧化硫浓度,S1 空气质量
+o3,float,μg/m³,当前小时臭氧浓度,S1 空气质量
+us_aqi,float,无量纲,接口提供的美国 EPA 口径 AQI（多污染物最大分指数）,S1 空气质量
+flag_clean_air,int,0/1,PM2.5 低于 3 μg/m³ 的极清洁时段标记,清洗规则 R3
+temperature,float,℃,2 米气温,S2 历史气象
+humidity,float,%,2 米相对湿度,S2 历史气象
+dew_point,float,℃,2 米露点温度,S2 历史气象
+precipitation,float,mm,小时降水量,S2 历史气象
+pressure,float,hPa,地面气压,S2 历史气象
+wind_speed,float,km/h,10 米风速,S2 历史气象
+wind_direction,float,°,10 米风向（0° 为正北，顺时针）,S2 历史气象
+cloud_cover,float,%,总云量,S2 历史气象
+hour,int,时,小时（0—23）,特征构建
+dow,int,—,星期（0=周一）,特征构建
+month,int,月,月份,特征构建
+hour_sin,float,—,小时正弦编码,特征构建
+hour_cos,float,—,小时余弦编码,特征构建
+dow_sin,float,—,星期正弦编码,特征构建
+dow_cos,float,—,星期余弦编码,特征构建
+is_weekend,int,0/1,是否周末,特征构建
+wind_dir_sin,float,—,风向正弦分量（循环编码）,特征构建
+wind_dir_cos,float,—,风向余弦分量（循环编码）,特征构建
+wind_u,float,km/h,东西向风分量（负值为西风输送）,特征构建
+wind_v,float,km/h,南北向风分量（负值为北风输送）,特征构建
+temp_dew_gap,float,℃,气温与露点之差，越小越接近饱和,特征构建
+is_raining,int,0/1,当前小时是否降水,特征构建
+pm25_lag1,float,μg/m³,1 小时前 PM2.5,滞后特征
+pm25_lag2,float,μg/m³,2 小时前 PM2.5,滞后特征
+pm25_lag3,float,μg/m³,3 小时前 PM2.5,滞后特征
+pm25_diff1,float,μg/m³,相对 1 小时前的变化量,滞后特征
+pm25_diff3,float,μg/m³,相对 3 小时前的变化量,滞后特征
+pm25_roll3,float,μg/m³,近 3 小时滑动均值,滞后特征
+y,float,μg/m³,标签：t+3 小时 PM2.5 浓度,标签
+y_grade,category,—,标签按 GB 3095—2012 分级,标签
+target_bin,int,0/1,标签是否达到 35 μg/m³（两阶段建模用）,标签
+split,category,—,train / test，按时间顺序切分,划分记录

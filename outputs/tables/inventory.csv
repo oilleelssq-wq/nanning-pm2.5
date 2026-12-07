@@ -1,0 +1,4 @@
+﻿数据源,文件,记录数,字段数,覆盖范围,关键字段,空值总数
+S1 空气质量,air_quality_raw.csv,2376,7,2026-08-31T00:00 至 2026-12-07T23:00,pm2_5、pm10、co、no2、so2、o3、us_aqi,0
+S2 历史气象,weather_raw.csv,2376,8,2026-08-31T00:00 至 2026-12-07T23:00,temperature、humidity、dew_point、precipitation、pressure、wind_speed、wind_direction、cloud_cover,0
+S3 站点实况,weather_cn_snapshots.csv,1,14,2026-12-07 14:53:22 采集（观测时刻 14:35）,collect_time、obs_time、city、temp、humidity、wind_dir、wind_level、wind_speed、pressure、visibility、rain、weather、aqi、aqi_pm25,0
