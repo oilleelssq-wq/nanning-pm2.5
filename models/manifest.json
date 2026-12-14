@@ -1,0 +1,103 @@
+{
+ "task": "南宁市 PM2.5 未来 3 小时浓度预测",
+ "target": "y = t+3 小时 PM2.5 浓度（μg/m³）",
+ "features": [
+  "pm2_5",
+  "pm10",
+  "co",
+  "no2",
+  "so2",
+  "o3",
+  "us_aqi",
+  "flag_clean_air",
+  "temperature",
+  "humidity",
+  "dew_point",
+  "precipitation",
+  "pressure",
+  "wind_speed",
+  "wind_direction",
+  "cloud_cover",
+  "hour",
+  "dow",
+  "month",
+  "hour_sin",
+  "hour_cos",
+  "dow_sin",
+  "dow_cos",
+  "is_weekend",
+  "wind_dir_sin",
+  "wind_dir_cos",
+  "wind_u",
+  "wind_v",
+  "temp_dew_gap",
+  "is_raining",
+  "pm25_lag1",
+  "pm25_lag2",
+  "pm25_lag3",
+  "pm25_diff1",
+  "pm25_diff3",
+  "pm25_roll3"
+ ],
+ "train_rows": 1896,
+ "test_rows": 474,
+ "train_range": [
+  "2026-08-31 03:00:00",
+  "2026-11-18 02:00:00"
+ ],
+ "test_range": [
+  "2026-11-18 03:00:00",
+  "2026-12-07 20:00:00"
+ ],
+ "final_model": "S2 概率加权组合（极端随机树 + 岭回归，按超标概率加权）",
+ "files": {
+  "model_et.joblib": "S1 极端随机树单模型",
+  "model_final.joblib": "S2 入选组合模型"
+ },
+ "test_metrics": [
+  {
+   "方案": "持续性基线",
+   "说明": "参照方法",
+   "MAE": 4.839,
+   "RMSE": 7.687,
+   "R2": 0.684,
+   "偏差": 0.002,
+   "峰值段MAE": 10.362,
+   "峰值召回": 0.724,
+   "误报率": 0.038
+  },
+  {
+   "方案": "岭回归",
+   "说明": "线性模型，alpha=0.3",
+   "MAE": 4.538,
+   "RMSE": 6.429,
+   "R2": 0.779,
+   "偏差": -1.469,
+   "峰值段MAE": 9.163,
+   "峰值召回": 0.621,
+   "误报率": 0.012
+  },
+  {
+   "方案": "S1 调参极端随机树",
+   "说明": "300 树、max_features=0.5",
+   "MAE": 4.087,
+   "RMSE": 6.028,
+   "R2": 0.806,
+   "偏差": -0.728,
+   "峰值段MAE": 10.648,
+   "峰值召回": 0.621,
+   "误报率": 0.01
+  },
+  {
+   "方案": "S2 概率加权组合（入选）",
+   "说明": "树模型 + 岭回归，按超标概率加权",
+   "MAE": 4.111,
+   "RMSE": 6.033,
+   "R2": 0.805,
+   "偏差": -1.166,
+   "峰值段MAE": 10.314,
+   "峰值召回": 0.621,
+   "误报率": 0.01
+  }
+ ]
+}

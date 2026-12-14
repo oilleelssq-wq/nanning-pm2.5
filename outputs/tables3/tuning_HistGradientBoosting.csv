@@ -1,0 +1,8 @@
+﻿参数,MAE,RMSE,R2,偏差,峰值段MAE,峰值段样本
+"learning_rate=0.05, max_iter=300, max_leaf_nodes=15, l2_regularization=0.0",3.698,5.223,0.762,0.24,7.651,35
+"learning_rate=0.02, max_iter=1200, max_leaf_nodes=15, l2_regularization=1.0",3.714,5.288,0.756,0.152,8.184,35
+"learning_rate=0.03, max_iter=800, max_leaf_nodes=15, l2_regularization=1.0",3.716,5.292,0.756,0.298,8.09,35
+"learning_rate=0.08, max_iter=300, max_leaf_nodes=15, l2_regularization=5.0",3.761,5.268,0.758,0.495,7.68,35
+"learning_rate=0.05, max_iter=500, max_leaf_nodes=15, l2_regularization=1.0",3.766,5.308,0.755,0.423,8.189,35
+"learning_rate=0.05, max_iter=500, max_leaf_nodes=7, l2_regularization=0.0",3.856,5.425,0.744,-0.182,8.401,35
+"learning_rate=0.05, max_iter=500, max_leaf_nodes=31, l2_regularization=1.0",3.858,5.419,0.744,0.638,7.957,35

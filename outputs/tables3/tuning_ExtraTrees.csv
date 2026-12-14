@@ -1,0 +1,8 @@
+﻿参数,MAE,RMSE,R2,偏差,峰值段MAE,峰值段样本
+"n_estimators=300, max_features=0.5, min_samples_leaf=1",3.664,5.054,0.777,0.392,6.574,35
+"n_estimators=300, max_features=1.0, min_samples_leaf=1",3.693,5.142,0.77,0.407,6.319,35
+"n_estimators=300, max_features=0.5, min_samples_leaf=2",3.698,5.166,0.767,0.263,7.137,35
+"n_estimators=500, max_features=0.5, min_samples_leaf=2",3.711,5.172,0.767,0.282,7.242,35
+"n_estimators=500, max_features=0.5, min_samples_leaf=4",3.73,5.236,0.761,0.254,7.479,35
+"n_estimators=300, max_features=0.5, min_samples_leaf=6",3.752,5.288,0.756,0.253,7.55,35
+"n_estimators=500, max_features=0.3, min_samples_leaf=2",3.773,5.255,0.759,0.235,7.448,35
