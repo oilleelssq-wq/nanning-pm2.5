@@ -1,0 +1,13 @@
+{
+ "et_max_abs_diff": 0.0,
+ "ridge_max_abs_diff": 0.0,
+ "logit_max_abs_diff": 0.0,
+ "n_test": 474,
+ "mae_et": 4.011,
+ "mae_blend": 4.064,
+ "mae_prob_mix": 4.107,
+ "r2_blend": 0.81,
+ "peak_auc": 0.959,
+ "node_count": 199858,
+ "npz_mb": 1.55
+}

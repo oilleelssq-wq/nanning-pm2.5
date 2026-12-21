@@ -1,0 +1,113 @@
+{
+ "app": "南宁市 PM2.5 未来 3 小时预测",
+ "task": "输入 t 时刻观测与近 3 小时历史，预测 t+3 小时 PM2.5 浓度（μg/m³）",
+ "features": [
+  "pm2_5",
+  "pm10",
+  "co",
+  "no2",
+  "so2",
+  "o3",
+  "us_aqi",
+  "flag_clean_air",
+  "temperature",
+  "humidity",
+  "dew_point",
+  "precipitation",
+  "pressure",
+  "wind_speed",
+  "wind_direction",
+  "cloud_cover",
+  "hour",
+  "dow",
+  "month",
+  "hour_sin",
+  "hour_cos",
+  "dow_sin",
+  "dow_cos",
+  "is_weekend",
+  "wind_dir_sin",
+  "wind_dir_cos",
+  "wind_u",
+  "wind_v",
+  "temp_dew_gap",
+  "is_raining",
+  "pm25_lag1",
+  "pm25_lag2",
+  "pm25_lag3",
+  "pm25_diff1",
+  "pm25_diff3",
+  "pm25_roll3"
+ ],
+ "n_features": 36,
+ "train_rows": 1896,
+ "train_range": [
+  "2026-08-31 03:00:00",
+  "2026-11-18 02:00:00"
+ ],
+ "test_rows": 474,
+ "test_range": [
+  "2026-11-18 03:00:00",
+  "2026-12-07 20:00:00"
+ ],
+ "et_params": {
+  "n_estimators": 150,
+  "max_depth": 14,
+  "min_samples_leaf": 2,
+  "max_features": 0.5,
+  "random_state": 42
+ },
+ "ridge_alpha": 0.3,
+ "formula": "组合预测 = 0.5×极端随机树 + 0.5×岭回归；概率加权版 = p×树 + (1-p)×组合，p 为 t+3 小时浓度 ≥35 的概率",
+ "test_metrics": {
+  "单模型_ET": {
+   "MAE": 4.011
+  },
+  "组合_ET_Ridge": {
+   "MAE": 4.064,
+   "R2": 0.81
+  },
+  "概率加权": {
+   "MAE": 4.107
+  },
+  "峰值概率_AUC": 0.959
+ },
+ "bands": [
+  {
+   "上限": 35,
+   "等级": "优",
+   "说明": "达到一级标准"
+  },
+  {
+   "上限": 75,
+   "等级": "良",
+   "说明": "达到二级标准"
+  },
+  {
+   "上限": 115,
+   "等级": "轻度污染",
+   "说明": "超过二级标准"
+  },
+  {
+   "上限": 150,
+   "等级": "中度污染",
+   "说明": "超过三级标准"
+  },
+  {
+   "上限": 250,
+   "等级": "重度污染",
+   "说明": "超过四级标准"
+  },
+  {
+   "上限": 10000,
+   "等级": "严重污染",
+   "说明": "超过五级标准"
+  }
+ ],
+ "peak_threshold": 35,
+ "stage3_reference": {
+  "S1_MAE": 4.087,
+  "S2_MAE": 4.111,
+  "说明": "阶段三 300 棵不限深度树 + 直方图梯度提升分类器的结果"
+ }
+}
