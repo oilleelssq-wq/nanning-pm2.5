@@ -5,6 +5,7 @@ data/processed/
 data/clean/
 .ipynb_checkpoints/
 *.docx
+!项目报告.docx
 
 # 打包中间产物（可复现，不入库）；只保留最终安装包 04-软件交付/dist/
 04-软件交付/packaging/build/

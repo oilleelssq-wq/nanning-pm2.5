@@ -252,7 +252,7 @@ p = P(doc, "——从数据采集到可安装的桌面应用", indent=False, siz
 p.runs[0]._element.get_or_add_rPr().rFonts.set(qn("w:eastAsia"), KAI)
 
 for line in ("《机器学习实战》项目实践（四）",
-             "姓名：【姓名】　　学号：【学号】",
+             "姓名：李绍庆　　学号：2415070115",
              "代码仓库：https://github.com/oilleelssq-wq/nanning-pm2.5",
              "完成日期：2026 年 12 月 21 日"):
     P(doc, line, indent=False, size=12, align=WD_ALIGN_PARAGRAPH.CENTER, before=8)
